@@ -1,0 +1,7 @@
+C:\Users\FRANÇA\source\repos\Calculadora\Calculadora\bin\Debug\Calculadora.exe.config
+C:\Users\FRANÇA\source\repos\Calculadora\Calculadora\bin\Debug\Calculadora.exe
+C:\Users\FRANÇA\source\repos\Calculadora\Calculadora\bin\Debug\Calculadora.pdb
+C:\Users\FRANÇA\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.AssemblyReference.cache
+C:\Users\FRANÇA\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\FRANÇA\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.exe
+C:\Users\FRANÇA\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.pdb
